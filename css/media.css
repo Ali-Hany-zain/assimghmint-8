@@ -1,0 +1,55 @@
+
+
+@media screen and (min-width:991px) {
+    main{
+        padding: 40px;
+        
+    }
+
+    ul{
+        margin-left: 400px !important;
+        
+    }
+    .title{
+        width: 100%;
+    }
+
+    ul li img {
+    width: 35% !important;
+    border:2px solid orangered ;
+    }
+
+    .textt{
+        display: none;
+    }
+
+    .leftSide .image .wordsImages{
+        left: 25px;
+    }
+    .leftSide .image img{
+    height: 100vh !important;
+    border-start-start-radius: 20px;
+    border-top-right-radius: 20px;
+    }
+    .sscrool{
+    overflow-y: scroll;
+    height: 370px;
+    
+
+}
+.tab-content{
+    height: 55vh;
+}
+
+}
+
+@media screen and (max-width:991px){
+    .rightSide .nutration{
+        overflow-y: scroll;
+        height: 300px;
+    }
+    .rightSide .chefs{
+        overflow-y: scroll;
+        height: 300px;
+    }
+}
